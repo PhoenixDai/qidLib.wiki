@@ -1,4 +1,5 @@
 tar -xvf jdk-7*
+
 sudo mkdir /usr/lib/jvm
 sudo mv ./jdk1.7* /usr/lib/jvm/jdk1.7.0
 sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk1.7.0/bin/java" 1
