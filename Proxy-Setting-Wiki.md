@@ -30,9 +30,11 @@ Specify values for Proxy host and Proxy port. ...
 Click OK to accept the changes.
 
 **proxy for java:**
+
 `java -Dhttp.proxyHost=webcache.example.com -Dhttp.proxyPort=8080`
 
 or 
+
 `System.setProperty("http.proxyHost", "webcache.example.com");`
 `System.setProperty("http.proxyPort", "8080")`
 
