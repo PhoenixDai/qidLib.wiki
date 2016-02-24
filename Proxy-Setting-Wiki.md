@@ -38,6 +38,8 @@ or
 `System.setProperty("http.proxyHost", "webcache.example.com");`
 `System.setProperty("http.proxyPort", "8080")`
 
+**ubuntu**
+
 sudo dpkg -i cloud-init_0.5.15-0ubuntu3~ppa1_all.deb
 - sudo rm /var/lib/cloud/sem/config-apt-update-upgrade.*
 - sudo reboot
