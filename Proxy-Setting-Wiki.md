@@ -29,6 +29,13 @@ Select the Use a proxy server to connect to the Internet check box.
 Specify values for Proxy host and Proxy port. ...
 Click OK to accept the changes.
 
+**proxy for java:**
+java -Dhttp.proxyHost=webcache.example.com -Dhttp.proxyPort=8080
+
+or 
+System.setProperty("http.proxyHost", "webcache.example.com");
+System.setProperty("http.proxyPort", "8080")
+
 sudo dpkg -i cloud-init_0.5.15-0ubuntu3~ppa1_all.deb
 - sudo rm /var/lib/cloud/sem/config-apt-update-upgrade.*
 - sudo reboot
