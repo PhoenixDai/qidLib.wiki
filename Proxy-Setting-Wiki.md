@@ -15,6 +15,9 @@ if git cannot get through proxy: `git config --global url."https://".insteadOf g
 `Sys.setenv(http_proxy="http://staff-proxy.ul.ie:8080")`  
 `Sys.getenv("http_proxy")`  
 
+**proxy setting for pip:** 
+`export MAVEN_OPTS="-DsocksProxyHost=127.0.0.1 -DsocksProxyPort=$PORT"`
+
 **proxy setting for pip:**  
 `export https_proxy=http://web-proxy.mydomain.com`  
 `sudo -E pip install somepackage`  
